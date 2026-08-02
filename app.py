@@ -1,7 +1,6 @@
 import streamlit as st
 import fitz
 import os
-from PIL import Image
 from pdf_utils import (
     merge_pdfs,
     split_pdf,
@@ -22,18 +21,8 @@ st.set_page_config(
 os.makedirs("uploads", exist_ok=True)
 os.makedirs("outputs", exist_ok=True)
 
-
-
-logo = Image.open("assets/logo.png")
-
-col1, col2 = st.columns([1,5])
-
-with col1:
-    st.image(logo, width=90)
-
-with col2:
-    st.title("📄 AI Smart PDF Editor")
-    st.write("Upload, Edit, Merge, Split and Manage PDFs")
+st.title("📄 AI Smart PDF Editor")
+st.write("Upload, Preview and Edit PDF Files")
 
 
 # Sidebar
