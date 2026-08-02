@@ -1,6 +1,7 @@
 import streamlit as st
 import fitz
 import os
+from PIL import Image
 from pdf_utils import (
     merge_pdfs,
     split_pdf,
